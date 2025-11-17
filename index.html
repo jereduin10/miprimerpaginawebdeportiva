@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deportes Pro - Tu Pasión por el Deporte</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">⚽ Deportes Pro</div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre">Sobre Nosotros</a></li>
+                    <li><a href="#servicios">Deportes</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container">
+                <h1>¡Vive tu Pasión por el Deporte!</h1>
+                <p>Entrenamiento, equipamiento y eventos deportivos de primer nivel</p>
+                <button class="cta-button">Únete Ya</button>
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <div class="container">
+                <h2>Sobre Nosotros</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>En Deportes Pro, creemos que el deporte es más que una actividad física: es un estilo de vida, una pasión que une a las personas y fortalece comunidades.</p>
+                        <p>Ofrecemos programas de entrenamiento personalizado, equipamiento de calidad profesional y organizamos eventos deportivos para todos los niveles. Nuestro equipo de entrenadores certificados está comprometido con tu éxito y bienestar.</p>
+                        <p>Ya seas un atleta profesional o estés comenzando tu viaje deportivo, aquí encontrarás todo lo que necesitas para alcanzar tus metas.</p>
+                    </div>
+                    <div class="about-image">
+                        <div class="placeholder-image"><img src="images/Deportes.jpg" alt="Deportes"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="services">
+            <div class="container">
+                <h2>Nuestros Deportes</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">⚽</div>
+                        <h3>Fútbol</h3>
+                        <p>Entrenamientos de fútbol para todas las edades y niveles. Canchas profesionales y equipos competitivos.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🏀</div>
+                        <h3>Baloncesto</h3>
+                        <p>Programas de baloncesto con entrenadores expertos. Mejora tu técnica y forma parte de nuestros equipos.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🏃‍♂️</div>
+                        <h3>Atletismo</h3>
+                        <p>Entrenamiento de atletismo personalizado. Pistas profesionales y programas de preparación física.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎾</div>
+                        <h3>Tenis</h3>
+                        <p>Clases de tenis individuales y grupales. Canchas de césped y pista dura disponibles.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🏋️‍♂️</div>
+                        <h3>Fitness</h3>
+                        <p>Gimnasio completamente equipado con entrenadores personales y programas de acondicionamiento.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🏊‍♀️</div>
+                        <h3>Natación</h3>
+                        <p>Clases de natación para principiantes y avanzados. Piscina olímpica y entrenadores certificados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2>Únete a Nuestro Equipo</h2>
+                <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;">¿Listo para comenzar tu entrenamiento? Contáctanos y te ayudaremos a alcanzar tus objetivos deportivos.</p>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="deporte">Deporte de Interés</label>
+                        <select id="deporte" name="deporte" style="width: 100%; padding: 12px; border: 2px solid #e5e7eb; border-radius: 8px; font-size: 1rem; font-family: inherit;">
+                            <option value="">Selecciona un deporte</option>
+                            <option value="futbol">Fútbol</option>
+                            <option value="baloncesto">Baloncesto</option>
+                            <option value="atletismo">Atletismo</option>
+                            <option value="tenis">Tenis</option>
+                            <option value="fitness">Fitness</option>
+                            <option value="natacion">Natación</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos sobre tus objetivos deportivos..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Enviar Solicitud</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Deportes Pro. Todos los derechos reservados. | Vive tu pasión, alcanza tus metas.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
